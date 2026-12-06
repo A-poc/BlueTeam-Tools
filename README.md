@@ -2096,3 +2096,7 @@ To request access to ThreatExchange, you have to submit an application via [http
 [ThreatExchange API Reference](https://developers.facebook.com/docs/threat-exchange/reference/apis)
 
 [GitHub - ThreatExchange](https://github.com/facebook/ThreatExchange/tree/main/python-threatexchange)
+
+### [Feodo Botnet Threat Intel MCP](https://www.mcpstamp.com/free-servers/feodo-botnet-threat-intel-mcp/)
+
+Free zero-auth Model Context Protocol server for querying live abuse.ch Feodo Tracker botnet C2 IP blocklists during incident response and threat hunting.
