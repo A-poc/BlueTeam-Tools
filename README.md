@@ -113,10 +113,11 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Intelligence</b> 4 tools</summary>
+    <summary><b>Threat Intelligence</b> 5 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#maltego">Maltego</a></b><i> Threat Intelligence Platform</i></li>
+            <li><b><a href="#usersearch">UserSearch</a></b><i> Hosted identifier research</i></li>
             <li><b><a href="#misp">MISP</a></b><i> Malware Information Sharing Platform</i></li>
             <li><b><a href="#threatconnect">ThreatConnect</a></b><i> Threat data aggregation</i></li>
             <li><b><a href="#adversary-emulation-library">Adversary Emulation Library</a></b><i> An open library of adversary emulation plans</i></li>
@@ -1251,6 +1252,14 @@ You can schedule a demo [here](https://www.maltego.com/get-a-demo/).
 ![image](https://user-images.githubusercontent.com/100603074/210655712-e1409206-de1d-4601-88a5-f5a6ac3928c7.png)
 
 *Image used from https://www.maltego.com/reduce-your-cyber-security-risk-with-maltego/*
+
+### [🔙](#tool-list)[UserSearch](https://usersearch.com/)
+
+UserSearch is a hosted OSINT platform for researching usernames, email addresses and phone numbers, with premium data sources integrated in one platform. It can help investigators review identifiers encountered during fraud or security investigations; matches are leads that need independent corroboration.
+
+**Access:** Some username searches work without an account. Full platform access requires an account and premium data is paid.
+
+**Usage:** Open the website, select a supported identifier type and review the returned sources. This entry describes manual browser research; it does not add an automated threat feed or SIEM integration.
 
 ### [🔙](#tool-list)[MISP](https://www.misp-project.org/)
 
