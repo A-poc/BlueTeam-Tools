@@ -36,12 +36,13 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Hunting</b> 3 tools</summary>
+    <summary><b>Threat Hunting</b> 4 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#threathuntapp">threathunt.app</a></b><i> Threat hunting toolkit</i></li>
             <li><b><a href="#huntio">hunt.io</a></b><i> Discover active C2 servers and perform proactive infrastructure hunting</i></li>
             <li><b><a href="#validin">Validin</a></b><i> Pivot through DNS, certificates, and host responses</i></li>
+        <li><b><a href="#impostro">Impostro</a></b><i> Free lookalike-domain checker: typo/homoglyph variants that resolve in DNS</i></li>
         </ul>
     </ul>
 </details>
@@ -309,6 +310,16 @@ Validin is a commercial internet intelligence and threat-hunting platform that a
 **Note:** *Tool is free but does require a "Professional Email" for verification purposes.*
 
 *Image used from https://www.validin.com/platform/core-search/*
+
+### [🔙](#tool-list) [Impostro](https://impostro.com/lookalike-domain-checker)
+
+Impostro is a free lookalike-domain checker for blue teams hunting impersonation infrastructure. Enter an organization's domain to generate typo and homoglyph variants and see which variants resolve in DNS.
+
+- **Variant generation**: *Typo and homoglyph lookalike variants of a target domain*
+- **DNS resolution check**: *Shows which variants actually resolve, to prioritize follow-up investigation*
+- **No account**: *Free checker, no sign-up required*
+
+**Note:** *DNS-only: a resolving variant is not by itself proof of malicious use, and the checker does not judge website content, mail setup, or ownership.**
 
 Network Discovery and Mapping
 ====================
