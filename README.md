@@ -10,6 +10,10 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 
 > 🔗 If you are a Red Teamer, check out [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools)
 
+> 🆕 Recently added: [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin) · [Lynis](#lynis) · [kc7cyber](#kc7cyber)
+
+> ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
+
 > **Warning** 
 > 
 > *The materials in this repository are for informational and educational purposes only. They are not intended for use in any illegal activities.*
@@ -196,7 +200,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
     <ul>
         <ul>
             <li><b><a href="#twitter">Twitter</a></b><i> Cyber Security Accounts</i></li>
-            <li><b><a href="#facebook-theatexchange">Facebook TheatExchange</a></b><i> Malicious indicators sharing platform</i></li>
+            <li><b><a href="#facebook-threatexchange">Facebook ThreatExchange</a></b><i> Malicious indicators sharing platform</i></li>
         </ul>
     </ul>
 </details>
@@ -230,7 +234,7 @@ Blue Team Tips
 
 ### [🔙](#tool-list)Detect Cryptojacking Malware with Proxy Logs
 
-**Description:** *Cryptojacking malware is becoming more suffisticated, with mining malware leveraging DLL sideloading to hide on machine and reducing CPU load to stay below detection thresholds. One thing they all have in common is they have to make connections to mining pools, this is where we can find them. Monitor your proxy and DNS logs for connections containing common mining pool strings (e.g `*xmr.*` OR `*pool.com` OR `*pool.org` OR `pool.*`).*
+**Description:** *Cryptojacking malware is becoming more sophisticated, with mining malware leveraging DLL sideloading to hide on machine and reducing CPU load to stay below detection thresholds. One thing they all have in common is they have to make connections to mining pools, this is where we can find them. Monitor your proxy and DNS logs for connections containing common mining pool strings (e.g `*xmr.*` OR `*pool.com` OR `*pool.org` OR `pool.*`).*
 
 **Credit:** [Dave Mckay](https://www.howtogeek.com/author/davidmckay/)
 
@@ -389,7 +393,7 @@ Full usage information can be found [here](https://nuclei.projectdiscovery.io/nu
 
 *Image used from https://www.appsecsanta.com/nuclei*
 
-### [🔙](#tool-list)[Masscan]()
+### [🔙](#tool-list)[Masscan](https://github.com/robertdavidgraham/masscan)
 
 A port scanner that is similar to nmap, but is much faster and can scan a large number of ports in a short amount of time.
 
@@ -475,7 +479,7 @@ Full usage information can be found [here](https://github.com/zmap/zmap/wiki).
 
 *Image used from https://www.hackers-arise.com/post/zmap-for-scanning-the-internet-scan-the-entire-internet-in-45-minutes*
 
-### [🔙](#tool-list)[Shodan]()
+### [🔙](#tool-list)[Shodan](https://www.shodan.io/)
 
 Shodan is a search engine for internet-connected devices.
 
@@ -1010,7 +1014,7 @@ More information about Kusto Query Language (KQL) can be found [here](https://le
 
 Malware authors spend a great deal of time and effort to develop complex code to perform malicious actions against a target system. It is crucial for malware to remain undetected and avoid sandbox analysis, antiviruses or malware analysts. 
 
-With this kind of technics, malware are able to pass under the radar and stay undetected on a system. The goal of this free database is to centralize the information about malware evasion techniques.
+With these kinds of techniques, malware are able to pass under the radar and stay undetected on a system. The goal of this free database is to centralize the information about malware evasion techniques.
 
 The project aims to provide Malware Analysts and Defenders with actionable insights and detection capabilities to shorten their response times.
 
@@ -1554,7 +1558,6 @@ If Ghidra failed to launch, see the [Troubleshooting](https://ghidra-sre.org/Ins
 
 *Image used from https://www.malwaretech.com/2019/03/video-first-look-at-ghidra-nsa-reverse-engineering-tool.html*
 
-
 ### [🔙](#tool-list)[decode-vbe](https://github.com/DidierStevens/DidierStevensSuite/blob/master/decode-vbe.py)
 
 Script Encoding was introduced by Microsoft (long ago) to prevent people from being able to read, understand and alter VBScript files. 
@@ -2013,6 +2016,8 @@ Visit [https://cyberdefenders.org/](https://cyberdefenders.org/) and create an a
 
 ![image](https://github.com/ahmedkhalidali/BlueTeam-Tools/assets/30199198/fe2ef3c9-d8a9-4a82-91c8-d93487df3afb)
 
+*Added by [@ahmedkhalidali](https://github.com/ahmedkhalidali)*
+
 ### [🔙](#tool-list)[PhishMe](https://cofense.com/product-services/phishme/)
 
 PhishMe is a company that provides security awareness training to help organizations educate their employees about how to identify and prevent phishing attacks. 
@@ -2075,7 +2080,7 @@ Some great accounts to follow:
 - [@mikko](https://twitter.com/mikko)
 - [@campuscodi](https://twitter.com/campuscodi)
 
-### [🔙](#tool-list)[Facebook TheatExchange](https://developers.facebook.com/docs/threat-exchange/getting-started)
+### [🔙](#tool-list)[Facebook ThreatExchange](https://developers.facebook.com/docs/threat-exchange/getting-started)
 
 Facebook ThreatExchange is a platform for security professionals to share and analyze information about cyber threats. 
 
