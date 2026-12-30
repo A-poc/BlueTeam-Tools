@@ -10,7 +10,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 
 > 🔗 If you are a Red Teamer, check out [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools)
 
-> 🆕 Recently added: [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin) · [Lynis](#lynis)
+> 🆕 Recently added: [NetAPI](#netapi) · [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin)
 
 > ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
 
@@ -40,12 +40,13 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Hunting</b> 3 tools</summary>
+    <summary><b>Threat Hunting</b> 4 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#threathuntapp">threathunt.app</a></b><i> Threat hunting toolkit</i></li>
             <li><b><a href="#huntio">hunt.io</a></b><i> Discover active C2 servers and perform proactive infrastructure hunting</i></li>
             <li><b><a href="#validin">Validin</a></b><i> Pivot through DNS, certificates, and host responses</i></li>
+            <li><b><a href="#netapi">NetAPI</a></b><i> Look up a domain or IP and pivot to every other domain on the same server</i></li>
         </ul>
     </ul>
 </details>
@@ -314,6 +315,27 @@ Validin is a commercial internet intelligence and threat-hunting platform that a
 **Note:** *Tool is free but does require a "Professional Email" for verification purposes.*
 
 *Image used from https://www.validin.com/platform/core-search/*
+
+### [🔙](#tool-list)[NetAPI](https://netapi.com/)
+
+NetAPI is a domain intelligence service for pivoting from one indicator to the infrastructure around it. A domain lookup shows the registrar, registration and expiry dates, nameservers, server IP and network, and whether the domain is on the current list of phishing and malware domains. An IP lookup lists the other domains on the address, counts its neighbors in the /24 and shows whether the address attacked the NetAPI honeypot sensors in the last 48 hours.
+
+The lookups on the site and both threat lists need no account. Daily lists of all registered domains in 1,500+ TLDs, including the ones registered in the last 24 hours, are part of the paid plans.
+
+**Usage:**
+
+```bash
+# Is an IP or a domain on the current threat lists? No key needed
+curl "https://netapi.com/api-json/?method=compromised-check&value=198.51.100.77"
+
+# IPs that attacked the sensors in the last 48 hours
+curl -O https://netapi.com/api2/netapi-compromised-ips.txt
+
+# Current phishing and malware domains
+curl -O https://netapi.com/api2/netapi-compromised-domains.txt
+```
+
+![image](https://github.com/user-attachments/assets/ca28a7dd-ff37-41be-ac99-7b58ab57a7cd)
 
 Network Discovery and Mapping
 ====================
