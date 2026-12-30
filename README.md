@@ -10,7 +10,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 
 > 🔗 If you are a Red Teamer, check out [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools)
 
-> 🆕 Recently added: [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin) · [Lynis](#lynis) · [kc7cyber](#kc7cyber)
+> 🆕 Recently added: [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin) · [Lynis](#lynis)
 
 > ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
 
@@ -97,7 +97,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Tools and Techniques</b> 12 tools</summary>
+    <summary><b>Threat Tools and Techniques</b> 13 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#lolbas-projectgithubio">lolbas-project.github.io</a></b><i> Living Off The Land Windows Binaries</i></li>
@@ -112,6 +112,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
             <li><b><a href="#vcg">VCG</a></b><i> Code security scanning tool</i></li>
             <li><b><a href="#cyberchef">CyberChef</a></b><i> GCHQ online data manipulation platform</i></li>
             <li><b><a href="#persistencesniper">PersistenceSniper</a></b><i> Find implants on Windows machines</i></li>
+            <li><b><a href="#loki-rs">Loki-RS</a></b><i> Fast YARA and IOC scanner</i></li>
         </ul>
     </ul>
 </details>
@@ -1234,6 +1235,40 @@ Full usage information can be found [here](https://github.com/last-byte/Persiste
 ![image](https://github.com/user-attachments/assets/15f722c7-f4ca-4ef8-a5a5-fb132eb2b58a)
 
 *Image used from https://hackers-arise.com/powershell-for-dfir-part-2-finding-persistence/*
+
+### [🔙](#tool-list)[Loki-RS](https://github.com/Neo23x0/Loki-RS)
+
+Loki-RS is a YARA and IOC scanner that checks files and process memory for signs of compromise. It is a rewrite of the original Loki scanner in Rust, and runs from a single binary with nothing to install on the host.
+
+It matches YARA rules, file hashes, filename patterns and C2 indicators, using the YARA Forge core rule set by default. Results are saved as a log, JSONL and an HTML report, making it useful for quickly triaging a suspicious machine or a mounted disk image.
+
+**Install:**
+
+```bash
+wget https://github.com/Neo23x0/Loki-RS/releases/download/v2.13.1/loki-linux-x86_64-v2.13.1.tar.gz
+tar -xzvf loki-linux-x86_64-v2.13.1.tar.gz
+cd loki-linux-*/
+
+# Update the signatures
+./loki-util update
+```
+
+**Usage:**
+
+```bash
+# Scan a specific folder
+sudo ./loki --folder /tmp
+
+# Scan a mounted image, skipping process memory
+sudo ./loki --no-procs --folder /mnt/image
+
+# Scan and send the logs to a remote syslog server
+sudo ./loki --remote syslog-host.internal:514 --remote-proto udp
+```
+
+![image](https://github.com/user-attachments/assets/ceefd198-b0bd-4349-bf21-211507a6a24c)
+
+*Image used from https://github.com/Neo23x0/Loki-RS*
 
 Threat Intelligence
 ====================
