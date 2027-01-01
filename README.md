@@ -10,7 +10,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 
 > 🔗 If you are a Red Teamer, check out [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools)
 
-> 🆕 Recently added: [Impostro](#impostro) · [NetAPI](#netapi) · [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio)
+> 🆕 Recently added: [NRD Lookup Table](#nrd-lookup-table) · [Impostro](#impostro) · [NetAPI](#netapi) · [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp)
 
 > ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
 
@@ -120,13 +120,14 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Intelligence</b> 4 tools</summary>
+    <summary><b>Threat Intelligence</b> 5 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#maltego">Maltego</a></b><i> Threat Intelligence Platform</i></li>
             <li><b><a href="#misp">MISP</a></b><i> Malware Information Sharing Platform</i></li>
             <li><b><a href="#threatconnect">ThreatConnect</a></b><i> Threat data aggregation</i></li>
             <li><b><a href="#adversary-emulation-library">Adversary Emulation Library</a></b><i> An open library of adversary emulation plans</i></li>
+            <li><b><a href="#nrd-lookup-table">NRD Lookup Table</a></b><i> Offline check for newly registered domains, updated hourly</i></li>
         </ul>
     </ul>
 </details>
@@ -1390,6 +1391,25 @@ Visit the resource [here](https://github.com/center-for-threat-informed-defense/
 ![image](https://user-images.githubusercontent.com/100603074/223865356-c4d491c3-edba-40d6-80b2-5c41029bddfd.png)
 
 *Image used from https://github.com/center-for-threat-informed-defense/adversary_emulation_library*
+
+### [🔙](#tool-list)[NRD Lookup Table](https://domainkits.com/download/nrd-lookup-table)
+
+A free lookup table of domains registered in the last 7, 30 or 60 days, updated every hour. A small Python script checks names from a file or stdin and prints the newly registered ones. Checks run offline, so the domains from your case stay on your machine. No account needed.
+
+**Install:**
+
+```bash
+curl -O https://raw.githubusercontent.com/domainkits/nrd-lookup-table/main/tests/nrd_check.py
+```
+
+**Usage:**
+
+```bash
+python3 nrd_check.py -f domains.txt
+python3 nrd_check.py --days 7 -f domains.txt
+```
+
+![image](https://github.com/user-attachments/assets/f460a489-9a58-475c-9e69-4936c1a6454d)
 
 Incident Response Planning
 ====================
