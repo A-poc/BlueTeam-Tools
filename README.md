@@ -10,7 +10,7 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 
 > 🔗 If you are a Red Teamer, check out [RedTeam-Tools](https://github.com/A-poc/RedTeam-Tools)
 
-> 🆕 Recently added: [NetAPI](#netapi) · [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio) · [Validin](#validin)
+> 🆕 Recently added: [Impostro](#impostro) · [NetAPI](#netapi) · [Loki-RS](#loki-rs) · [threathunt.app](#threathuntapp) · [hunt.io](#huntio)
 
 > ➕ Know a good tool? [Suggest it here](../../issues/new?template=add-tool.yml)
 
@@ -40,13 +40,14 @@ Some of the tools may be specifically designed for blue teaming, while others ar
 </details>
 
 <details open>
-    <summary><b>Threat Hunting</b> 4 tools</summary>
+    <summary><b>Threat Hunting</b> 5 tools</summary>
     <ul>
         <ul>
             <li><b><a href="#threathuntapp">threathunt.app</a></b><i> Threat hunting toolkit</i></li>
             <li><b><a href="#huntio">hunt.io</a></b><i> Discover active C2 servers and perform proactive infrastructure hunting</i></li>
             <li><b><a href="#validin">Validin</a></b><i> Pivot through DNS, certificates, and host responses</i></li>
             <li><b><a href="#netapi">NetAPI</a></b><i> Look up a domain or IP and pivot to every other domain on the same server</i></li>
+            <li><b><a href="#impostro">Impostro</a></b><i> Find live lookalike domains impersonating a brand</i></li>
         </ul>
     </ul>
 </details>
@@ -336,6 +337,14 @@ curl -O https://netapi.com/api2/netapi-compromised-domains.txt
 ```
 
 ![image](https://github.com/user-attachments/assets/ca28a7dd-ff37-41be-ac99-7b58ab57a7cd)
+
+### [🔙](#tool-list)[Impostro](https://impostro.com)
+
+Free checker showing which lookalike domains impersonating a brand already resolve, for phishing hunting and blocklist building. No account; DNS-only free tier. The checker is a free/freemium web tool; monitoring/screenshots are paid. OSS variant generator (MIT): https://github.com/impostro/lookalike-variants
+
+![image](https://github.com/user-attachments/assets/42a401b3-c555-4231-8d6a-ab8385d68c5a)
+
+*Added by [@MintCodes](https://github.com/MintCodes)*
 
 Network Discovery and Mapping
 ====================
